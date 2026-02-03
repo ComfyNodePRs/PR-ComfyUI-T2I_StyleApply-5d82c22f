@@ -1,4 +1,4 @@
-# ComfyUI T2I Apply Style Node
+# ComfyUI T2I Apply Style Node (only SD 1.5)
 
 Simple node for ComfyUI that applies a text-to-image (T2I) style to an image or embedding with support for start/end frame control and a weight parameter.
 
