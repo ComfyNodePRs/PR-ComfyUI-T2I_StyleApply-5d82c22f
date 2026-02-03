@@ -27,5 +27,4 @@ Notes
 - When using for animations, ensure frame indices match your sequence indexing (0-based vs 1-based depending on your pipeline).
 - If `Start` > `End`, the node will skip applying the style.
 
-License
-This README is provided as-is to document the node's behavior.
+
